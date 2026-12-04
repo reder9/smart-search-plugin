@@ -1,0 +1,25 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:f="/lib/form">
+    <f:section title="Smart Search &amp; Command Palette">
+        <f:entry title="Upgrade Global Command Palette (Ctrl+K / Cmd+K)" field="enhanceCommandPalette"
+                 description="Replaces the default Jenkins Command Palette with Smart Search for instant fuzzy matching across jobs, SCM repositories, build agents, labels, and admin pages.">
+            <f:checkbox />
+        </f:entry>
+        <f:entry title="Index SCM Repository URLs &amp; Slugs" field="indexScmRepositories"
+                 description="Extracts Git and SCM repository names from job configurations, Multibranch sources, Pipeline scripts, and build checkouts so users can search by repository name or 'repo:owner/name'.">
+            <f:checkbox />
+        </f:entry>
+        <f:entry title="De-noise Ephemeral Multibranch Branches" field="deNoiseMultibranchBranches"
+                 description="Prioritizes folders, Multibranch parent projects, and primary branches (main, master, develop) above PR and feature branches unless branch keywords are typed.">
+            <f:checkbox />
+        </f:entry>
+        <f:entry title="Restrict Build Agents to Permitted Users" field="restrictAgentsToPermittedUsers"
+                 description="Only shows build agents, node labels, and agent tabs/pills to users with Agent permissions (Configure, Extended Read, Connect, Disconnect, Delete) or System Read / Manage / Administer permissions.">
+            <f:checkbox />
+        </f:entry>
+        <f:entry title="Max Suggestions Per Category in Quick Palette" field="maxDropdownPerGroup"
+                 description="Guaranteed top slots per category (Jobs, Agents, Repositories, Admin) so large job lists never starve out build agents.">
+            <f:number clazz="number" min="2" max="25" step="1" />
+        </f:entry>
+    </f:section>
+</j:jelly>

@@ -1,0 +1,4 @@
+<?jelly escape-by-default='true'?>
+<div>
+    Provides fast, fuzzy, role-aware global search and a modernized Command Palette (<code>Ctrl+K</code> / <code>Cmd+K</code>) across Jenkins jobs, folders, SCM repositories, build agents, node labels, and administrative pages.
+</div>

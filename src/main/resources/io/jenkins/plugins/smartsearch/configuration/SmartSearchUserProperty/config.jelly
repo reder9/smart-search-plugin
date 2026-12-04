@@ -1,0 +1,35 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:f="/lib/form">
+    <j:set var="currentMode" value="${instance != null ? instance.searchMode : 'DEFAULT'}" />
+    <f:entry title="Search Bar &amp; Command Palette (Ctrl+K / Cmd+K)"
+             description="Choose whether pressing Ctrl+K / Cmd+K or clicking the top search icon opens Smart Search or Jenkins' built-in Classic Search. Even when Classic Search is selected, you can still open Smart Search anytime with Ctrl+Shift+K or at /smart-search.">
+        <div class="jenkins-select">
+            <select name="searchMode" class="jenkins-select__input">
+                <j:choose>
+                    <j:when test="${currentMode == 'DEFAULT'}">
+                        <option value="DEFAULT" selected="selected">Follow System Default</option>
+                    </j:when>
+                    <j:otherwise>
+                        <option value="DEFAULT">Follow System Default</option>
+                    </j:otherwise>
+                </j:choose>
+                <j:choose>
+                    <j:when test="${currentMode == 'SMART'}">
+                        <option value="SMART" selected="selected">Smart Search Command Palette (Jobs, SCM Repos, Agents)</option>
+                    </j:when>
+                    <j:otherwise>
+                        <option value="SMART">Smart Search Command Palette (Jobs, SCM Repos, Agents)</option>
+                    </j:otherwise>
+                </j:choose>
+                <j:choose>
+                    <j:when test="${currentMode == 'CLASSIC'}">
+                        <option value="CLASSIC" selected="selected">Classic Jenkins Search</option>
+                    </j:when>
+                    <j:otherwise>
+                        <option value="CLASSIC">Classic Jenkins Search</option>
+                    </j:otherwise>
+                </j:choose>
+            </select>
+        </div>
+    </f:entry>
+</j:jelly>

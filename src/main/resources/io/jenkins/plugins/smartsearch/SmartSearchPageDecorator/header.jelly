@@ -1,0 +1,14 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core">
+    <j:if test="${it.isReadable()}">
+        <link rel="stylesheet" href="${resURL}/plugin/smart-search/css/smart-search.css" type="text/css" />
+        <script src="${resURL}/plugin/smart-search/js/smart-search-palette.js"
+                defer="defer"
+                data-root-url="${rootURL}"
+                data-enhance-palette="${it.isEnhanceCommandPalette()}"
+                data-user-search-mode="${it.getUserSearchMode()}"
+                data-preferences-url="${it.getUserPreferencesUrl()}"
+                data-can-view-agents="${it.isCanViewAgents()}"
+                data-can-view-admin="${it.isCanViewAdmin()}"></script>
+    </j:if>
+</j:jelly>
