@@ -284,19 +284,19 @@
 .ss-item-icon.ss-status-success {
   color: var(--ss-success);
   background: var(--ss-success-bg);
-  border-color: rgba(16, 185, 129, 0.3);
+  border-color: color-mix(in srgb, var(--ss-success) 30%, transparent);
 }
 
 .ss-item-icon.ss-status-failure {
   color: var(--ss-danger);
   background: var(--ss-danger-bg);
-  border-color: rgba(239, 68, 68, 0.3);
+  border-color: color-mix(in srgb, var(--ss-danger) 30%, transparent);
 }
 
 .ss-item-icon.ss-status-warning {
   color: var(--ss-warning);
   background: var(--ss-warning-bg);
-  border-color: rgba(245, 158, 11, 0.35);
+  border-color: color-mix(in srgb, var(--ss-warning) 35%, transparent);
 }
 
 .ss-item-icon.ss-status-accent {
