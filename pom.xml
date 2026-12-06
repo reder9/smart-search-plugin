@@ -37,13 +37,6 @@
         <url>https://github.com/jenkinsci/${project.artifactId}-plugin/issues</url>
     </issueManagement>
 
-    <developers>
-        <developer>
-            <id>reder9</id>
-            <name>RederSoft</name>
-        </developer>
-    </developers>
-
     <properties>
         <changelist>999999-SNAPSHOT</changelist>
         <gitHubRepo>jenkinsci/${project.artifactId}-plugin</gitHubRepo>
@@ -62,8 +55,8 @@
         <dependencies>
             <dependency>
                 <groupId>io.jenkins.tools.bom</groupId>
-                <artifactId>bom-2.555.x</artifactId>
-                <version>7280.ve2096dda_41b_9</version>
+                <artifactId>bom-${jenkins.baseline}.x</artifactId>
+                <version>7436.v02974117228b_</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>

@@ -4,51 +4,30 @@
    ========================================================================== */
 
 :root {
-  --ss-bg-surface: var(--card-background, #ffffff);
-  --ss-bg-subtle: var(--background, #f8fafc);
-  --ss-bg-hover: rgba(6, 182, 212, 0.08);
-  --ss-bg-active: rgba(6, 182, 212, 0.14);
-  --ss-border: var(--border-color, #e2e8f0);
-  --ss-border-strong: rgba(6, 182, 212, 0.45);
-  --ss-text-primary: var(--text-color, #0f172a);
-  --ss-text-secondary: var(--text-color-secondary, #64748b);
-  --ss-accent: #0891b2;
-  --ss-accent-bright: #06b6d4;
-  --ss-accent-soft: rgba(6, 182, 212, 0.12);
-  --ss-success: #10b981;
-  --ss-success-bg: rgba(16, 185, 129, 0.12);
-  --ss-danger: #ef4444;
-  --ss-danger-bg: rgba(239, 68, 68, 0.12);
-  --ss-warning: #f59e0b;
-  --ss-warning-bg: rgba(245, 158, 11, 0.14);
-  --ss-purple: #8b5cf6;
-  --ss-purple-bg: rgba(139, 92, 246, 0.12);
-  --ss-backdrop: rgba(15, 23, 42, 0.55);
-  --ss-shadow-modal: 0 24px 60px -12px rgba(15, 23, 42, 0.38), 0 0 0 1px rgba(148, 163, 184, 0.18);
-  --ss-shadow-card: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
-  --ss-kbd-bg: rgba(148, 163, 184, 0.16);
-  --ss-kbd-border: rgba(148, 163, 184, 0.34);
-}
-
-[data-theme="dark"],
-[data-theme="dark-system"],
-html.theme-dark,
-body.theme-dark {
-  --ss-bg-surface: var(--card-background, #161b26);
-  --ss-bg-subtle: var(--background, #0f141d);
-  --ss-bg-hover: rgba(34, 211, 238, 0.09);
-  --ss-bg-active: rgba(34, 211, 238, 0.16);
-  --ss-border: var(--border-color, rgba(148, 163, 184, 0.18));
-  --ss-border-strong: rgba(34, 211, 238, 0.5);
-  --ss-text-primary: var(--text-color, #f1f5f9);
-  --ss-text-secondary: var(--text-color-secondary, #94a3b8);
-  --ss-accent: #22d3ee;
-  --ss-accent-bright: #06b6d4;
-  --ss-accent-soft: rgba(34, 211, 238, 0.14);
-  --ss-backdrop: rgba(2, 6, 23, 0.72);
-  --ss-shadow-modal: 0 28px 70px -10px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(34, 211, 238, 0.22);
-  --ss-kbd-bg: rgba(148, 163, 184, 0.14);
-  --ss-kbd-border: rgba(148, 163, 184, 0.26);
+  --ss-bg-surface: var(--card-background, var(--background));
+  --ss-bg-subtle: var(--background);
+  --ss-bg-hover: var(--item-background--hover, color-mix(in srgb, var(--accent-color) 10%, transparent));
+  --ss-bg-active: var(--item-background--active, color-mix(in srgb, var(--accent-color) 16%, transparent));
+  --ss-border: var(--card-border-color, var(--input-border));
+  --ss-border-strong: color-mix(in srgb, var(--accent-color) 55%, transparent);
+  --ss-text-primary: var(--text-color);
+  --ss-text-secondary: var(--text-color-secondary);
+  --ss-accent: var(--accent-color);
+  --ss-accent-bright: var(--accent-color);
+  --ss-accent-soft: color-mix(in srgb, var(--accent-color) 12%, transparent);
+  --ss-success: var(--green);
+  --ss-success-bg: color-mix(in srgb, var(--green) 14%, transparent);
+  --ss-danger: var(--red);
+  --ss-danger-bg: color-mix(in srgb, var(--red) 14%, transparent);
+  --ss-warning: var(--orange);
+  --ss-warning-bg: color-mix(in srgb, var(--orange) 16%, transparent);
+  --ss-purple: var(--purple);
+  --ss-purple-bg: color-mix(in srgb, var(--purple) 14%, transparent);
+  --ss-backdrop: color-mix(in srgb, var(--black, black) 55%, transparent);
+  --ss-shadow-modal: var(--dialog-box-shadow, 0 24px 60px -12px rgba(0, 0, 0, 0.38));
+  --ss-shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --ss-kbd-bg: var(--button-background, color-mix(in srgb, var(--text-color) 10%, transparent));
+  --ss-kbd-border: var(--card-border-color, color-mix(in srgb, var(--text-color) 22%, transparent));
 }
 
 /* ==========================================================================
