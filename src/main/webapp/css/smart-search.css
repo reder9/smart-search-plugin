@@ -24,8 +24,8 @@
   --ss-purple: var(--purple);
   --ss-purple-bg: color-mix(in srgb, var(--purple) 14%, transparent);
   --ss-backdrop: color-mix(in srgb, var(--black, black) 55%, transparent);
-  --ss-shadow-modal: var(--dialog-box-shadow, 0 24px 60px -12px rgba(0, 0, 0, 0.38));
-  --ss-shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --ss-shadow-modal: var(--dialog-box-shadow, 0 24px 60px -12px color-mix(in srgb, var(--black, black) 38%, transparent));
+  --ss-shadow-card: 0 1px 3px color-mix(in srgb, var(--black, black) 6%, transparent), 0 1px 2px color-mix(in srgb, var(--black, black) 4%, transparent);
   --ss-kbd-bg: var(--button-background, color-mix(in srgb, var(--text-color) 10%, transparent));
   --ss-kbd-border: var(--card-border-color, color-mix(in srgb, var(--text-color) 22%, transparent));
 }
@@ -308,7 +308,7 @@
 .ss-item-icon.ss-status-purple {
   color: var(--ss-purple);
   background: var(--ss-purple-bg);
-  border-color: rgba(139, 92, 246, 0.32);
+  border-color: color-mix(in srgb, var(--ss-purple) 32%, transparent);
 }
 
 .ss-item-text {
@@ -378,19 +378,19 @@
 .ss-badge-online {
   color: var(--ss-success);
   background: var(--ss-success-bg);
-  border-color: rgba(16, 185, 129, 0.35);
+  border-color: color-mix(in srgb, var(--ss-success) 35%, transparent);
 }
 
 .ss-badge-offline {
   color: var(--ss-danger);
   background: var(--ss-danger-bg);
-  border-color: rgba(239, 68, 68, 0.35);
+  border-color: color-mix(in srgb, var(--ss-danger) 35%, transparent);
 }
 
 .ss-badge-busy {
   color: var(--ss-warning);
   background: var(--ss-warning-bg);
-  border-color: rgba(245, 158, 11, 0.35);
+  border-color: color-mix(in srgb, var(--ss-warning) 35%, transparent);
 }
 
 /* Inline Quick Actions (hover / keyboard-selection revealed for clean scannability) */
@@ -426,26 +426,26 @@
   border-radius: 50%;
   background: var(--ss-accent-bright);
   margin-right: 6px;
-  box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.7);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--ss-accent) 70%, transparent);
   animation: ss-pulse-ring 1.6s ease-out infinite;
 }
 
 @keyframes ss-pulse-ring {
   0% {
-    box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.65);
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--ss-accent) 65%, transparent);
   }
   70% {
-    box-shadow: 0 0 0 7px rgba(6, 182, 212, 0);
+    box-shadow: 0 0 0 7px transparent;
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(6, 182, 212, 0);
+    box-shadow: 0 0 0 0 transparent;
   }
 }
 
 .ss-badge-cred {
   color: var(--ss-purple);
   background: var(--ss-purple-bg);
-  border-color: rgba(139, 92, 246, 0.35);
+  border-color: color-mix(in srgb, var(--ss-purple) 35%, transparent);
 }
 
 .ss-mini-btn {
