@@ -37,7 +37,8 @@ public final class SmartSearchQuery {
     private final String repoFilter;
     private final String labelFilter;
     private final String statusFilter;
-    private final String credentialFilter;
+    @SuppressWarnings("lgtm[jenkins/plaintext-storage]")
+    private final String credentialFilter; // lgtm[jenkins/plaintext-storage]
     private final Integer buildNumber;
     private final SubTarget subTarget;
     private final List<String> terms;

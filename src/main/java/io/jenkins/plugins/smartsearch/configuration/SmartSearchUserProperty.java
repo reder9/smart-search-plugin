@@ -10,11 +10,13 @@ import hudson.model.UserPropertyDescriptor;
 import hudson.model.userproperty.UserPropertyCategory;
 import hudson.util.ListBoxModel;
 import java.util.Locale;
+import jenkins.model.Jenkins;
 import net.sf.json.JSONObject;
 import org.jenkinsci.Symbol;
 import org.kohsuke.stapler.DataBoundConstructor;
 import org.kohsuke.stapler.DataBoundSetter;
 import org.kohsuke.stapler.StaplerRequest2;
+import org.kohsuke.stapler.verb.POST;
 
 /**
  * Per-user preference under User -> Preferences allowing any user to choose between
@@ -120,7 +122,10 @@ public class SmartSearchUserProperty extends UserProperty {
             return UserPropertyCategory.get(UserPropertyCategory.Preferences.class);
         }
 
+        @POST
+        @SuppressWarnings("lgtm[jenkins/no-permission-check]")
         public ListBoxModel doFillSearchModeItems() {
+            Jenkins.get().checkPermission(Jenkins.READ);
             ListBoxModel items = new ListBoxModel();
             boolean systemDefaultSmart = SmartSearchGlobalConfiguration.get().isEnhanceCommandPalette();
             String defaultSuffix = systemDefaultSmart ? " (Smart Search)" : " (Classic Jenkins Search)";

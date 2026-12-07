@@ -99,7 +99,7 @@ public class SmartSearchGlobalConfiguration extends GlobalConfiguration {
 
     @POST
     public FormValidation doCheckMaxDropdownPerGroup(@QueryParameter String value) {
-        Jenkins.get().checkAnyPermission(Jenkins.ADMINISTER, Jenkins.MANAGE);
+        Jenkins.get().checkPermission(Jenkins.ADMINISTER);
         try {
             int parsed = Integer.parseInt(value);
             if (parsed < 2 || parsed > 25) {
